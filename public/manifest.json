@@ -1,0 +1,18 @@
+{
+  "name": "HELL ESCAPE",
+  "short_name": "HELL ESCAPE",
+  "description": "Escape 20 realms of Hell across 100 devilishly clever platforming levels.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b050a",
+  "theme_color": "#1a0714",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

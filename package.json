@@ -1,0 +1,17 @@
+{
+  "name": "hell-escape",
+  "version": "1.0.0",
+  "description": "HELL ESCAPE - 2D mobile landscape platformer with 20 stages and 100 surprise-trap levels",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "verify": "node tests/verify-levels.ts"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
